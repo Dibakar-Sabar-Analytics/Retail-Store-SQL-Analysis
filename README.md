@@ -80,6 +80,14 @@ The project covers six levels of SQL querying:
 - UNION
 - Combining conditions to identify overlapping customer records
 
+## 📂 Project Files
+
+- 📄 [Database SQL File](./ecommerce_database.sql)
+- 📄 [SQL Queries File](./sql_queries.sql)
+- 🗂️ [EER Diagram Model](./ecommerce_erd.mwb)
+- 🖼️ [EER Diagram Image](./ecommerce_erd.png)
+- 📊 [Business Analysis SQL](./business_analysis.sql) – Business-focused queries for sales, customers, products, payments, and reviews.
+
 ## 💼 Business Questions Explored
 
 - Which customers have placed orders?
