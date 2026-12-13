@@ -84,9 +84,12 @@ The project covers six levels of SQL querying:
 
 - 📄 [Database SQL File](./ecommerce_database.sql)
 - 📄 [SQL Queries File](./sql_queries.sql)
-- 🗂️ [EER Diagram Model](./ecommerce_erd.mwb)
-- 🖼️ [EER Diagram Image](./ecommerce_erd.png)
-- 📊 [Business Analysis SQL](./business_analysis.sql) – Business-focused queries for sales, customers, products, payments, and reviews.
+- 📄 [SQL Queries File](./SQL-Scripts)
+- 🗂️ [EER Diagram Model](./Retail_store1.sql.mwb)
+- 🖼️ [EER Diagram Image](./Retail_Store_ERD.png)
+- 🖼️ [Query_Results Image](./level 4 Q.3.png)
+- 🖼️ [Query Results Image](./level 4 Q.7.png)
+- 📊 [Business Analysis SQL](./business_analysis.sql) – Business-focused queries for sales, customers, products, payments, and reviews...
 
 ## 💼 Business Questions Explored
 
