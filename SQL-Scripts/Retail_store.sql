@@ -1,4 +1,4 @@
--- SQL Project – Retail Store
+- SQL Project – Retail Store
 
 create database Retail_Store;
 use retail_store;
