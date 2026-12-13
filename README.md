@@ -21,6 +21,10 @@ The project focuses on solving practical retail business questions through struc
 
 **Database Name:** `Retail_Store`
 
+The following diagram represents the database structure and relationships between the six tables.
+
+![E-Commerce Database ER Diagram](Retail_Store_ERD.png)
+
 The database consists of six relational tables:
 
 | Table | Description |
