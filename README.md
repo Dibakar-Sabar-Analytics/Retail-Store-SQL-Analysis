@@ -2,9 +2,9 @@
 
 ## 📌 Project Overview
 
-A MySQL-based retail store analysis project developed to explore customer behavior, product performance, sales trends, and payment activities.
+A SQL-based retail store analysis project developed using MySQL to explore customer behavior, product performance, order trends, and payment activities.
 
-The project focuses on solving practical business questions using SQL queries, relational database management, and data analysis.
+The project focuses on solving practical retail business questions through structured SQL queries, relational database management, and data analysis.
 
 ## 🎯 Project Objectives
 
@@ -12,7 +12,7 @@ The project focuses on solving practical business questions using SQL queries, r
 - Evaluate order volume and sales performance.
 - Explore product categories, pricing, and inventory.
 - Analyze payment methods and transaction records.
-- Identify repeat customers and purchasing patterns.
+- Identify customers with repeat purchases.
 - Examine product reviews and customer engagement.
 
 ## 🗄️ Database Design
@@ -23,26 +23,27 @@ The database consists of six relational tables connected through primary and for
 
 ### Entity Relationship Diagram (ERD)
 
-The following ER diagram illustrates the database structure and relationships between the six tables.
+The following diagram illustrates the database structure and relationships between the six tables.
 
-![Retail Store Entity Relationship Diagram](ERD/Retail_Store_ERD.png)
+![Retail Store ERD](ERD/Retail_Store_ERD.png)
 
 ### Database Tables
 
 | Table | Description |
 |---|---|
-| Customers | Customer information and contact details |
-| Products | Product catalog, pricing, and inventory |
+| Customers | Customer details |
+| Products | Product catalog and inventory |
 | Orders | Customer order information |
-| Order_Items | Products and quantities associated with each order |
-| Payments | Payment details and transaction methods |
-| Product_Reviews | Customer ratings and product reviews |
+| Order_Items | Products and quantities in each order |
+| Payments | Payment details and methods |
+| Product_Reviews | Customer ratings and reviews |
 
 ## 🛠️ Tools & Technologies
 
 - MySQL
 - MySQL Workbench
 - SQL
+- GitHub
 
 ## 📚 SQL Concepts & Techniques
 
@@ -50,7 +51,7 @@ The project covers six levels of SQL querying:
 
 **Level 1 – SQL Fundamentals**
 - SELECT, DISTINCT, WHERE
-- Filtering with IN, BETWEEN, LIKE
+- IN, BETWEEN, LIKE
 - ORDER BY and LIMIT
 
 **Level 2 – Filtering & Formatting**
@@ -60,7 +61,7 @@ The project covers six levels of SQL querying:
 - DATE() and calculated columns
 
 **Level 3 – Aggregate Functions**
-- COUNT(), SUM(), AVG(), MIN(), MAX()
+- COUNT(), SUM(), AVG()
 - GROUP BY and HAVING
 - Business metrics and aggregations
 
@@ -78,7 +79,7 @@ The project covers six levels of SQL querying:
 
 **Level 6 – Set Operations**
 - UNION
-- Identifying overlapping customer records using set-based logic
+- Combining conditions to identify overlapping customer records
 
 ## 💼 Business Questions Explored
 
@@ -92,25 +93,34 @@ The project covers six levels of SQL querying:
 - How many orders are placed by each customer?
 - Which customers have both placed orders and reviewed products?
 
-## 📸 Query Results
-
-Selected screenshots of SQL query execution and results:
-
-### Level 4 – Question 3
-![Level 4 Question 3](Screenshots/level_4_Q3.png)
-
-### Level 4 – Question 7
-![Level 4 Question 7](Screenshots/level_4_Q7.png)
-
 ## 📂 Project Files
 
 | File | Description |
 |---|---|
-| [SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, and SQL queries |
+| [SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, sample data, and SQL queries |
 | [ERD Image](ERD/Retail_Store_ERD.png) | Visual representation of database relationships |
 | [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
 | [Question 3 Screenshot](Screenshots/level_4_Q3.png) | SQL query execution result |
 | [Question 7 Screenshot](Screenshots/level_4_Q7.png) | SQL query execution result |
+
+## 📁 Repository Structure
+
+```text
+Retail-Store-SQL-Analysis/
+│
+├── README.md
+│
+├── SQL-Scripts/
+│   └── Retail_store.sql
+│
+├── ERD/
+│   ├── Retail_Store_ERD.png
+│   └── Retail_store1.sql.mwb
+│
+└── Screenshots/
+    ├── level_4_Q3.png
+    └── level_4_Q7.png
+```
 
 ## 🎓 Learning Outcomes
 
