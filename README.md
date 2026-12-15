@@ -112,30 +112,6 @@ Based on the analysis:
 4. **Revenue monitoring:** Investigate the decline in revenue after March 2025 to identify potential changes in demand or sales performance.
 5. **Order management:** Investigate the 99 cancelled orders to understand their causes and identify opportunities to reduce cancellations.
 
-
-## 📂 Project Files
-
-| File | Description |
-|---|---|
-| [SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, sample data, and SQL queries |
-| [ERD Image](ERD/Retail_Store_ERD.png) | Visual representation of database relationships |
-| [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
-| [Question 3 Screenshot](Screenshots/level_4_Q3.png) | SQL query execution result |
-| [Question 7 Screenshot](Screenshots/level_4_Q7.png) | SQL query execution result |
-- `SQL-Scripts/Retail_store.sql` — Database creation and setup.
-- `SQL-Scripts/03_sql_practice_queries.sql` — SQL practice queries.
-- `SQL-Scripts/04_Business_Analysis_Queries.sql` — Business analysis queries.
-- `ERD/Retail_Store_ERD.png` — Entity Relationship Diagram.
-- `Query-Results/` — Screenshots of query outputs.
-
-## 10. Conclusion
-
-This project demonstrates how SQL can be used to analyze retail business data and extract meaningful insights.
-
-By applying relational joins, aggregate functions, date-based analysis, and grouping techniques, the project explores customer purchasing behavior, revenue trends, product performance, and order management.
-
-It
-
 ## 📁 Repository Structure
 
 ```text
@@ -155,34 +131,22 @@ Retail-Store-SQL-Analysis/
     └── level_4_Q7.png
 ```
 
-## 🎓 Learning Outcomes
+## 📂 Project Files
 
-Through this project, I strengthened my understanding of:
+| File | Description |
+|---|---|
+| [SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, sample data, and SQL queries |
+| [ERD Image](ERD/Retail_Store_ERD.png) | Visual representation of database relationships |
+| [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
+| [Question 3 Screenshot](Screenshots/level_4_Q3.png) | SQL query execution result |
+| [Question 7 Screenshot](Screenshots/level_4_Q7.png) | SQL query execution result |
+- `SQL-Scripts/Retail_store.sql` — Database creation and setup.
+- `SQL-Scripts/03_sql_practice_queries.sql` — SQL practice queries.
+- `SQL-Scripts/04_Business_Analysis_Queries.sql` — Business analysis queries.
+- `ERD/Retail_Store_ERD.png` — Entity Relationship Diagram.
+- `Query-Results/` — Screenshots of query outputs.
 
-- Relational database design and relationships.
-- SQL fundamentals and advanced querying.
-- Data aggregation and multi-table joins.
-- Subqueries and set operations.
-- Translating business questions into SQL solutions.
-
-This project helped me develop a practical approach to database management and business-oriented data analysis.
-
-## 👨‍💻 Author
-
-**Dibakar Sabar**
-
-Aspiring Data Analyst | SQL | Python | Power BI | Excel
-
----
-
-*This project was completed as part of the Data Analytics with GenAI learning program at Career247.*
-
-
-
-
-
-
-## 10. Conclusion
+## 🎓 Conclusion
 
 This project demonstrates how SQL can be used to analyze retail business data and extract meaningful insights.
 
@@ -190,8 +154,13 @@ By applying relational joins, aggregate functions, date-based analysis, and grou
 
 It strengthened my practical understanding of SQL and demonstrated how data analysis can support business decision-making.
 
----
+## 👨‍💻 Author
 
 **Project Focus:** Retail Data Analysis | MySQL | Business Intelligence
 
 **Author:** Dibakar Sabar
+Aspiring Data Analyst | SQL | Python | Power BI | Excel
+
+---
+
+*This project was completed as part of the Data Analytics with GenAI learning program at Career247.*
