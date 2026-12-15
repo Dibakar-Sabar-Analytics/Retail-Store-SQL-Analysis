@@ -165,54 +165,37 @@ The following screenshots demonstrate the successful execution of the 10 busines
 | Q9 | Average Order Value | 17,402.43 |
 | Q10 | Order Status Distribution | 400 orders |
 
-### Individual Query Screenshots
+## 📸 Individual Query Screenshots
 
-### Q3 – Customers Without Orders
-
-![Q3 Customers Without Orders](Screenshots/level_4_Q3.png)
-
-### Q7 – Best-Selling Product
-
-![Q7 Best-Selling Product](Screenshots/level_4_Q7.png)
-**Q1 – Total Registered Customers**
-
+### Q1 — Total Registered Customers
 ![Q1 Total Customers](Screenshots/Q1_Total_Customers.png)
 
-**Q2 – Customers Who Placed Orders**
-
+### Q2 — Customers Who Placed Orders
 ![Q2 Customers With Orders](Screenshots/Q2_Customers_With_Orders.png)
 
-**Q3 – Customers Without Orders**
-
+### Q3 — Customers Without Orders
 ![Q3 Customers Without Orders](Screenshots/Q3_Customers_Without_Orders.png)
 
-**Q4 – Top 5 Customers by Spending**
+### Q4 — Top 5 Customers by Spending
+![Q4 Top 5 Customers](Screenshots/Q4_Top_5_Customer.png)
 
-![Q4 Top Customers](Screenshots/Q4_Top_5_Customers.png)
+### Q5 — Top 5 Customers by Order Frequency
+![Q5 Top 5 Customers by Number of Orders](Screenshots/Q5_Top_5_customers_by_number_of_orders.png)
 
-**Q5 – Top 5 Customers by Order Frequency**
+### Q6 — Monthly Revenue Analysis
+![Q6 Monthly Revenue Analysis](Screenshots/Q6_Monthly_revenue_analysis.png)
 
-![Q5 Customer Orders](Screenshots/Q5_Top_5_Customers_By_Orders.png)
+### Q7 — Best-Selling Product
+![Q7 Best-Selling Product](Screenshots/Q7_Best-Selling_Product.png)
 
-**Q6 – Monthly Revenue Analysis**
+### Q8 — Revenue by Product Category
+![Q8 Revenue by Product Category](Screenshots/Q8-Revenue_by_product_category.png)
 
-![Q6 Monthly Revenue](Screenshots/Q6_Monthly_Revenue.png)
-
-**Q7 – Best-Selling Product**
-
-![Q7 Best Selling Product](Screenshots/Q7_Best_Selling_Product.png)
-
-**Q8 – Revenue by Product Category**
-
-![Q8 Category Revenue](Screenshots/Q8_Revenue_By_Category.png)
-
-**Q9 – Average Order Value**
-
+### Q9 — Average Order Value
 ![Q9 Average Order Value](Screenshots/Q9_Average_Order_Value.png)
 
-**Q10 – Order Status Distribution**
-
-![Q10 Order Status](Screenshots/Q10_Order_Status_Distribution.png)
+### Q10 — Order Status Distribution
+![Q10 Order Status Distribution](Screenshots/Q10_Order_Status_Distribution.png)
 
 ## 📂 Project Files
 
