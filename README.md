@@ -192,10 +192,12 @@ The following screenshots demonstrate the successful execution of the 10 busines
 ![Q8 Revenue by Product Category](Screenshots/Q8-Revenue_by_product_category.png)
 
 ### Q9 — Average Order Value
-![Q9 Average Order Value](Screenshots/Q9_Average_Order_Value.png)
+
+![Q9 Average Order Value](Screenshots/Q9_Average_Order_Value.webp)
 
 ### Q10 — Order Status Distribution
-![Q10 Order Status Distribution](Screenshots/Q10_Order_Status_Distribution.png)
+
+![Q10 Order Status Distribution](Screenshots/Q10_Order_Status_Distribution.webp)
 
 ## 📂 Project Files
 
