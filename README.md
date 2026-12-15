@@ -169,6 +169,13 @@ The following screenshots demonstrate the successful execution of the 10 busines
 
 ### Individual Query Screenshots
 
+### Q3 – Customers Without Orders
+
+![Q3 Customers Without Orders](Screenshots/level_4_Q3.png)
+
+### Q7 – Best-Selling Product
+
+![Q7 Best-Selling Product](Screenshots/level_4_Q7.png)
 **Q1 – Total Registered Customers**
 
 ![Q1 Total Customers](Screenshots/Q1_Total_Customers.png)
