@@ -70,9 +70,9 @@ The following SQL concepts were applied:
 9. What is the Average Order Value (AOV)?
 10. What is the distribution of orders by status?
 
-## Key Business Insights
+## 💡 Key Business Insights
 
-### Customer Analysis
+### 👥 Customer Analysis
 
 - The store has **30 registered customers**.
 - All 30 customers have placed at least one order.
@@ -80,7 +80,7 @@ The following SQL concepts were applied:
 - Kara Zavala is the highest-spending customer, with total spending of **435,408.89**.
 - Kara Zavala also leads order frequency with **20 orders**.
 
-### Sales and Revenue Analysis
+### 🛒 Sales and Revenue Analysis
 
 - Total revenue across the 13 analyzed months is **6,960,973.66**.
 - March 2025 recorded the highest monthly revenue of **716,748.25**.
@@ -88,12 +88,12 @@ The following SQL concepts were applied:
 - Revenue declined after March 2025, reaching **390,515.24** in June 2025.
 - Clothing is the highest-revenue category, generating **1,937,607.42**.
 
-### Product Analysis
+### 🏆 Product Analysis
 
 - Assume Serve is the best-selling product, with **83 units sold**.
 - Clothing and Electronics are the two highest-revenue product categories.
 
-### Order Analysis
+### 📦 Order Analysis
 
 - The dataset contains **400 orders**.
 - Delivered: 105 orders.
@@ -102,15 +102,15 @@ The following SQL concepts were applied:
 - Pending: 94 orders.
 - Average Order Value is **17,402.43**.
 
-## Business Recommendations
+## 🎯 Business Recommendations
 
 Based on the analysis:
 
-1. **Customer engagement:** Continue strengthening relationships with existing customers through loyalty programs and personalized offers.
-2. **High-value customers:** Consider targeted rewards and retention strategies for customers with high spending and frequent purchases.
-3. **Category performance:** Investigate the factors behind strong Clothing and Electronics revenue and explore opportunities to improve other categories.
-4. **Revenue monitoring:** Investigate the decline in revenue after March 2025 to identify potential changes in demand or sales performance.
-5. **Order management:** Investigate the 99 cancelled orders to understand their causes and identify opportunities to reduce cancellations.
+1. 🎯 **Customer engagement:** Continue strengthening relationships with existing customers through loyalty programs and personalized offers.
+2. 📈 **High-value customers:** Consider targeted rewards and retention strategies for customers with high spending and frequent purchases.
+3. 🏆 **Category performance:** Investigate the factors behind strong Clothing and Electronics revenue and explore opportunities to improve other categories.
+4. 📊 **Revenue monitoring:** Investigate the decline in revenue after March 2025 to identify potential changes in demand or sales performance.
+5. 🤝 **Order management:** Investigate the 99 cancelled orders to understand their causes and identify opportunities to reduce cancellations.
 
 ## 📁 Repository Structure
 
