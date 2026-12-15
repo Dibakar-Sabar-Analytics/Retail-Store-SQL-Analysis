@@ -120,7 +120,9 @@ Retail-Store-SQL-Analysis/
 ├── README.md
 │
 ├── SQL-Scripts/
-│   └── Retail_store.sql
+│   ├── Retail_store.sql
+│   ├── 03_sql_practice_queries.sql
+│   └── 04_Business_Analysis_Queries.sql
 │
 ├── ERD/
 │   ├── Retail_Store_ERD.png
@@ -128,8 +130,84 @@ Retail-Store-SQL-Analysis/
 │
 └── Screenshots/
     ├── level_4_Q3.png
-    └── level_4_Q7.png
+    ├── level_4_Q7.png
+    ├── Q1_Total_Customers.png
+    ├── Q2_Customers_With_Orders.png
+    ├── Q3_Customers_Without_Orders.png
+    ├── Q4_Top_5_Customers.png
+    ├── Q5_Top_5_Customers_By_Orders.png
+    ├── Q6_Monthly_Revenue.png
+    ├── Q7_Best_Selling_Product.png
+    ├── Q8_Revenue_By_Category.png
+    ├── Q9_Average_Order_Value.png
+    └── Q10_Order_Status_Distribution.png
 ```
+
+## 📸 Query Results & Screenshots
+
+The following screenshots demonstrate the successful execution of the 10 business analysis queries in MySQL Workbench.
+
+### Customer Analysis
+
+| Query | Description | Result |
+|---|---|---|
+| Q1 | Total Registered Customers | 30 |
+| Q2 | Customers Who Placed Orders | 30 |
+| Q3 | Customers Without Orders | 0 |
+| Q4 | Top 5 Customers by Spending | [View Screenshot](Screenshots/Q4_Top_5_Customers.png) |
+| Q5 | Top 5 Customers by Order Frequency | [View Screenshot](Screenshots/Q5_Top_5_Customers_By_Orders.png) |
+
+### Sales & Product Analysis
+
+| Query | Description | Result |
+|---|---|---|
+| Q6 | Monthly Revenue Analysis | [View Screenshot](Screenshots/Q6_Monthly_Revenue.png) |
+| Q7 | Best-Selling Product | Assume Serve — 83 units |
+| Q8 | Revenue by Product Category | [View Screenshot](Screenshots/Q8_Revenue_By_Category.png) |
+| Q9 | Average Order Value | 17,402.43 |
+| Q10 | Order Status Distribution | 400 orders |
+
+### Individual Query Screenshots
+
+**Q1 – Total Registered Customers**
+
+![Q1 Total Customers](Screenshots/Q1_Total_Customers.png)
+
+**Q2 – Customers Who Placed Orders**
+
+![Q2 Customers With Orders](Screenshots/Q2_Customers_With_Orders.png)
+
+**Q3 – Customers Without Orders**
+
+![Q3 Customers Without Orders](Screenshots/Q3_Customers_Without_Orders.png)
+
+**Q4 – Top 5 Customers by Spending**
+
+![Q4 Top Customers](Screenshots/Q4_Top_5_Customers.png)
+
+**Q5 – Top 5 Customers by Order Frequency**
+
+![Q5 Customer Orders](Screenshots/Q5_Top_5_Customers_By_Orders.png)
+
+**Q6 – Monthly Revenue Analysis**
+
+![Q6 Monthly Revenue](Screenshots/Q6_Monthly_Revenue.png)
+
+**Q7 – Best-Selling Product**
+
+![Q7 Best Selling Product](Screenshots/Q7_Best_Selling_Product.png)
+
+**Q8 – Revenue by Product Category**
+
+![Q8 Category Revenue](Screenshots/Q8_Revenue_By_Category.png)
+
+**Q9 – Average Order Value**
+
+![Q9 Average Order Value](Screenshots/Q9_Average_Order_Value.png)
+
+**Q10 – Order Status Distribution**
+
+![Q10 Order Status](Screenshots/Q10_Order_Status_Distribution.png)
 
 ## 📂 Project Files
 
@@ -140,11 +218,15 @@ Retail-Store-SQL-Analysis/
 | [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
 | [Question 3 Screenshot](Screenshots/level_4_Q3.png) | SQL query execution result |
 | [Question 7 Screenshot](Screenshots/level_4_Q7.png) | SQL query execution result |
-- `SQL-Scripts/Retail_store.sql` — Database creation and setup.
-- `SQL-Scripts/03_sql_practice_queries.sql` — SQL practice queries.
-- `SQL-Scripts/04_Business_Analysis_Queries.sql` — Business analysis queries.
-- `ERD/Retail_Store_ERD.png` — Entity Relationship Diagram.
-- `Query-Results/` — Screenshots of query outputs.
+
+|---|---|
+| [Main SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, sample data, and SQL setup |
+| [SQL Practice Queries](SQL-Scripts/03_sql_practice_queries.sql) | SQL practice and learning queries |
+| [Business Analysis Queries](SQL-Scripts/04_Business_Analysis_Queries.sql) | 10 business analysis queries |
+| [ERD Image](ERD/Retail_Store_ERD.png) | Visual representation of database relationships |
+| [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
+
+
 
 ## 🎓 Conclusion
 
