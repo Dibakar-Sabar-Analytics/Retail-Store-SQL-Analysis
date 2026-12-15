@@ -207,17 +207,18 @@ The following screenshots demonstrate the successful execution of the 10 busines
 
 ![Q10 Order Status Distribution](Screenshots/Q10_Order_Status_Distribution.png)
 
+All 10 query execution screenshots are available in the `Screenshots/` folder.
+
 ## 📂 Project Files
 
-| File | Description |
+| File / Folder | Description |
 |---|---|
 | [Main SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, and sample data |
-| [SQL Practice Queries](SQL-Scripts/03_sql_practice_queries.sql) | SQL practice queries |
+| [SQL Practice Queries](SQL-Scripts/03_sql_practice_queries.sql) | SQL practice and learning queries |
 | [Business Analysis Queries](SQL-Scripts/04_Business_Analysis_Queries.sql) | 10 business analysis queries |
 | [ERD Image](ERD/Retail_Store_ERD.png) | Entity Relationship Diagram |
+| [Screenshots](Screenshots/) | Results of all 10 business analysis queries |
 | [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
-
-All 10 query execution screenshots are available in the `Screenshots/` folder.
 
 ## 🎓 Conclusion
 
