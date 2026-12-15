@@ -129,16 +129,14 @@ Retail-Store-SQL-Analysis/
 │   └── Retail_store1.sql.mwb
 │
 └── Screenshots/
-    ├── level_4_Q3.png
-    ├── level_4_Q7.png
     ├── Q1_Total_Customers.png
     ├── Q2_Customers_With_Orders.png
     ├── Q3_Customers_Without_Orders.png
-    ├── Q4_Top_5_Customers.png
-    ├── Q5_Top_5_Customers_By_Orders.png
-    ├── Q6_Monthly_Revenue.png
-    ├── Q7_Best_Selling_Product.png
-    ├── Q8_Revenue_By_Category.png
+    ├── Q4_Top_5_Customer.png
+    ├── Q5_Top_5_customers_by_number_of_orders.png
+    ├── Q6_Monthly_revenue_analysis.png
+    ├── Q7_Best-Selling_Product.png
+    ├── Q8-Revenue_by_product_category.png
     ├── Q9_Average_Order_Value.png
     └── Q10_Order_Status_Distribution.png
 ```
