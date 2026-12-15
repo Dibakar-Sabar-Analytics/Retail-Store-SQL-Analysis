@@ -230,10 +230,12 @@ It strengthened my practical understanding of SQL and demonstrated how data anal
 
 ## 👨‍💻 Author
 
+**Dibakar Sabar**  
+Aspiring Data Analyst | SQL | Python | Power BI | Excel
+
 **Project Focus:** Retail Data Analysis | MySQL | Business Intelligence
 
-**Author:** Dibakar Sabar
-Aspiring Data Analyst | SQL | Python | Power BI | Excel
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/dibakar-sabar-315611206/) | [GitHub](https://github.com/Dibakar-Sabar-Analytics)
 
 ---
 
