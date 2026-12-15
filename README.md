@@ -152,16 +152,16 @@ The following screenshots demonstrate the successful execution of the 10 busines
 | Q1 | Total Registered Customers | 30 |
 | Q2 | Customers Who Placed Orders | 30 |
 | Q3 | Customers Without Orders | 0 |
-| Q4 | Top 5 Customers by Spending | [View Screenshot](Screenshots/Q4_Top_5_Customers.png) |
-| Q5 | Top 5 Customers by Order Frequency | [View Screenshot](Screenshots/Q5_Top_5_Customers_By_Orders.png) |
+| Q4 | Top 5 Customers by Spending | [View Screenshot](Screenshots/Q4_Top_5_Customer.png) |
+| Q5 | Top 5 Customers by Order Frequency | [View Screenshot](Screenshots/Q5_Top_5_customers_by_number_of_orders.png) |
 
 ### Sales & Product Analysis
 
 | Query | Description | Result |
 |---|---|---|
-| Q6 | Monthly Revenue Analysis | [View Screenshot](Screenshots/Q6_Monthly_Revenue.png) |
+| Q6 | Monthly Revenue Analysis | [View Screenshot](Screenshots/Q6_Monthly_revenue_analysis.png) |
 | Q7 | Best-Selling Product | Assume Serve — 83 units |
-| Q8 | Revenue by Product Category | [View Screenshot](Screenshots/Q8_Revenue_By_Category.png) |
+| Q8 | Revenue by Product Category | [View Screenshot](Screenshots/Q8-Revenue_by_product_category.png) |
 | Q9 | Average Order Value | 17,402.43 |
 | Q10 | Order Status Distribution | 400 orders |
 
