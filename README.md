@@ -218,13 +218,13 @@ The following screenshots demonstrate the successful execution of the 10 busines
 
 | File | Description |
 |---|---|
-| [Main SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, sample data, and SQL setup |
-| [SQL Practice Queries](SQL-Scripts/03_sql_practice_queries.sql) | SQL practice and learning queries |
+| [Main SQL Script](SQL-Scripts/Retail_store.sql) | Database creation, table structures, and sample data |
+| [SQL Practice Queries](SQL-Scripts/03_sql_practice_queries.sql) | SQL practice queries |
 | [Business Analysis Queries](SQL-Scripts/04_Business_Analysis_Queries.sql) | 10 business analysis queries |
-| [ERD Image](ERD/Retail_Store_ERD.png) | Visual representation of database relationships |
+| [ERD Image](ERD/Retail_Store_ERD.png) | Entity Relationship Diagram |
 | [MySQL Workbench Model](ERD/Retail_store1.sql.mwb) | Editable database model |
 
-
+All 10 query execution screenshots are available in the `Screenshots/` folder.
 
 ## 🎓 Conclusion
 
